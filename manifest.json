@@ -1,0 +1,12 @@
+{
+  "name": "Nuri Key Pro",
+  "short_name": "Nuri Key Pro",
+  "description": "Private Admin License Code Generator for Nuri Khata",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
