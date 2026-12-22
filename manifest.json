@@ -1,11 +1,11 @@
 {
-  "name": "Nuri Key Pro",
-  "short_name": "Nuri Key Pro",
-  "description": "Private Admin License Code Generator for Nuri Khata",
+  "name": "Nuri Khata — নুরি খাতা",
+  "short_name": "Nuri Khata",
+  "description": "Pro Offline Village Shop Digital Khata & Animated Little Nuri Assistant",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#0b1120",
-  "theme_color": "#0b1120",
+  "background_color": "#073b3a",
+  "theme_color": "#073b3a",
   "icons": [
     { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
